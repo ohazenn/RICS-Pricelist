@@ -1,0 +1,14 @@
+{
+  "total": 1,
+  "viewers": [
+    {
+      "username": "o_hazenn",
+      "karma": 1000.0,
+      "coins": 100000020,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "488063454"
+      }
+    }
+  ]
+}
