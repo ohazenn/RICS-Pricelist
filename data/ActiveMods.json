@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-03T03:38:40.2433589Z",
-  "totalActiveMods": 166,
+  "exportedAt": "2026-12-04T05:53:20.9253791Z",
+  "totalActiveMods": 162,
   "mods": [
     {
       "author": "Lanilor",
@@ -25,12 +25,6 @@
       "name": "[CAP] Rimworld Interactive Chat Service",
       "steamId": "3603078790",
       "version": "1.57.0"
-    },
-    {
-      "author": "Nals",
-      "name": "[NL] Dynamic Portraits",
-      "steamId": "2253730555",
-      "version": null
     },
     {
       "author": "Nals",
@@ -153,12 +147,6 @@
       "version": null
     },
     {
-      "author": "UnlimitedHugs",
-      "name": "Defensive Positions",
-      "steamId": "761219125",
-      "version": null
-    },
-    {
       "author": "Owlchemist",
       "name": "Door Clearance",
       "steamId": "3261310587",
@@ -247,12 +235,6 @@
       "name": "Harmony",
       "steamId": "2009463077",
       "version": "3.0.4.0"
-    },
-    {
-      "author": "UnlimitedHugs",
-      "name": "HugsLib",
-      "steamId": "818773962",
-      "version": null
     },
     {
       "author": "erdelf",
@@ -381,6 +363,12 @@
       "version": null
     },
     {
+      "author": "Peppsen",
+      "name": "P-Music",
+      "steamId": "725130005",
+      "version": null
+    },
+    {
       "author": "EoralMilk",
       "name": "Pawn Texture Offset Adjuster",
       "steamId": null,
@@ -393,21 +381,9 @@
       "version": null
     },
     {
-      "author": "Taranchuk",
-      "name": "Performance Optimizer",
-      "steamId": "2664723367",
-      "version": null
-    },
-    {
       "author": "Mehni",
       "name": "Pick Up And Haul",
       "steamId": "1279012058",
-      "version": null
-    },
-    {
-      "author": "Peppsen",
-      "name": "P-Music",
-      "steamId": "725130005",
       "version": null
     },
     {
@@ -486,7 +462,7 @@
       "author": "B4ttl3m3d (Dev),  Pumpkinlass (Art)",
       "name": "SimpleBabyCarry",
       "steamId": "3692756679",
-      "version": "6.1.0"
+      "version": "7.0.0"
     },
     {
       "author": "Sarg",
