@@ -346,5 +346,29 @@
     "ModSource": "Vanilla Gravship Expanded - Chapter 1",
     "modactive": true,
     "Version": 2
+  },
+  "BMT_Calm": {
+    "DefName": "BMT_Calm",
+    "Label": "calm",
+    "Description": "The ground is calm and undisturbed. No penalties or modifiers.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Biomes! Caverns",
+    "modactive": true,
+    "Version": 2
+  },
+  "BMT_FungalCavern": {
+    "DefName": "BMT_FungalCavern",
+    "Label": "Cavern",
+    "Description": "The ground is calm and undisturbed. No penalties or modifiers.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Biomes! Caverns",
+    "modactive": true,
+    "Version": 2
   }
 }

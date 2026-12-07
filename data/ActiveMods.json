@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-07T02:07:36.0585076Z",
-  "totalActiveMods": 205,
+  "exportedAt": "2026-12-07T13:05:02.7256660Z",
+  "totalActiveMods": 209,
   "mods": [
     {
       "author": "Lanilor",
@@ -129,6 +129,36 @@
       "version": null
     },
     {
+      "author": "The Biomes Mod Team",
+      "name": "Biomes! Caverns",
+      "steamId": "2969748433",
+      "version": null
+    },
+    {
+      "author": "The Biomes Mod Team",
+      "name": "Biomes! Core",
+      "steamId": "2038000893",
+      "version": null
+    },
+    {
+      "author": "The Biomes Mod Team",
+      "name": "Biomes! Framework",
+      "steamId": "3709492514",
+      "version": null
+    },
+    {
+      "author": "The Biomes Mod Team",
+      "name": "Biomes! Oasis",
+      "steamId": "2538518381",
+      "version": null
+    },
+    {
+      "author": "The Biomes Mod Team",
+      "name": "Biomes! Polluted Lands",
+      "steamId": "3390196656",
+      "version": null
+    },
+    {
       "author": "AUTOMATIC",
       "name": "Bionic icons",
       "steamId": "1677616980",
@@ -199,12 +229,6 @@
       "name": "Door Clearance",
       "steamId": "3261310587",
       "version": "1.0.4"
-    },
-    {
-      "author": "dracoix",
-      "name": "Door Mat",
-      "steamId": "1505423207",
-      "version": null
     },
     {
       "author": "Jongsh",
