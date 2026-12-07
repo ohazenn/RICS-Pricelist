@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-04T05:53:20.9253791Z",
-  "totalActiveMods": 162,
+  "exportedAt": "2026-12-07T02:07:36.0585076Z",
+  "totalActiveMods": 205,
   "mods": [
     {
       "author": "Lanilor",
@@ -24,7 +24,7 @@
       "author": "Captolamia",
       "name": "[CAP] Rimworld Interactive Chat Service",
       "steamId": "3603078790",
-      "version": "1.57.0"
+      "version": "1.58.0"
     },
     {
       "author": "Nals",
@@ -81,9 +81,21 @@
       "version": null
     },
     {
+      "author": "Luved",
+      "name": "Animal Traits System",
+      "steamId": "3652630316",
+      "version": null
+    },
+    {
       "author": "Ludeon Studios",
       "name": "Anomaly",
       "steamId": null,
+      "version": null
+    },
+    {
+      "author": "Kennro,  Ovross",
+      "name": "Anomaly Mutations Expanded",
+      "steamId": "3836076384",
       "version": null
     },
     {
@@ -105,6 +117,18 @@
       "version": null
     },
     {
+      "author": "baolei",
+      "name": "baolei的动画增强",
+      "steamId": "3833680066",
+      "version": null
+    },
+    {
+      "author": "RedMattis",
+      "name": "Better Gene Inheritance",
+      "steamId": "3046776238",
+      "version": null
+    },
+    {
       "author": "AUTOMATIC",
       "name": "Bionic icons",
       "steamId": "1677616980",
@@ -123,10 +147,22 @@
       "version": null
     },
     {
+      "author": "Sideria",
+      "name": "Body Soft Physics",
+      "steamId": "3850963449",
+      "version": null
+    },
+    {
       "author": "Andreas Pardeike",
       "name": "Camera+",
       "steamId": "867467808",
       "version": "3.4.9.0"
+    },
+    {
+      "author": "Ren7z",
+      "name": "Clean Textures",
+      "steamId": "2865361569",
+      "version": null
     },
     {
       "author": "CrashM",
@@ -141,9 +177,21 @@
       "version": null
     },
     {
+      "author": "BlackPhoenix",
+      "name": "Conversion Overhaul",
+      "steamId": "3841854931",
+      "version": null
+    },
+    {
       "author": "Ludeon Studios",
       "name": "Core",
       "steamId": null,
+      "version": null
+    },
+    {
+      "author": "HaiLuan, 昏暗",
+      "name": "Dlc collaboration - Void universe",
+      "steamId": "3587277884",
       "version": null
     },
     {
@@ -157,6 +205,12 @@
       "name": "Door Mat",
       "steamId": "1505423207",
       "version": null
+    },
+    {
+      "author": "Jongsh",
+      "name": "Endless Horizon",
+      "steamId": "3842486043",
+      "version": "1.0.0.7"
     },
     {
       "author": "IcyCheeseCake",
@@ -192,6 +246,12 @@
       "author": "IcyCheeseCake",
       "name": "Faction - Elves",
       "steamId": "3726293423",
+      "version": null
+    },
+    {
+      "author": "Rosnok",
+      "name": "Faster Modded Interactions",
+      "steamId": "3653400760",
       "version": null
     },
     {
@@ -237,6 +297,12 @@
       "version": "3.0.4.0"
     },
     {
+      "author": "Sam Hunt",
+      "name": "Hemophage Warcasket",
+      "steamId": "3844425399",
+      "version": "1.1.0"
+    },
+    {
       "author": "erdelf",
       "name": "Humanoid Alien Races",
       "steamId": "839005762",
@@ -267,6 +333,30 @@
       "version": null
     },
     {
+      "author": "rosaline",
+      "name": "Intimacy - Friends n' Lovers",
+      "steamId": "3498422643",
+      "version": null
+    },
+    {
+      "author": "rosaline",
+      "name": "Intimacy - Gender Works",
+      "steamId": "3534254491",
+      "version": null
+    },
+    {
+      "author": "rosaline",
+      "name": "Intimacy - Homely",
+      "steamId": "3767605238",
+      "version": null
+    },
+    {
+      "author": "rosaline",
+      "name": "Intimacy - Socio Butterfly",
+      "steamId": "3630896210",
+      "version": null
+    },
+    {
       "author": "ordpus",
       "name": "Log After Def Error (Continued)",
       "steamId": "3550944748",
@@ -279,6 +369,18 @@
       "version": null
     },
     {
+      "author": "GoGaTio",
+      "name": "Mechanoid Upgrades",
+      "steamId": "3365118555",
+      "version": null
+    },
+    {
+      "author": "Sam Hunt",
+      "name": "Medic Warcasket",
+      "steamId": "3835096426",
+      "version": "1.0.0"
+    },
+    {
       "author": "Andromeda",
       "name": "Milky Way",
       "steamId": "3773448562",
@@ -288,6 +390,12 @@
       "author": "WarspiteEnthusiast",
       "name": "More grouped buildings",
       "steamId": "3343888138",
+      "version": null
+    },
+    {
+      "author": "Toastyman",
+      "name": "More Ritual Seats",
+      "steamId": "3411913071",
       "version": null
     },
     {
@@ -363,6 +471,12 @@
       "version": null
     },
     {
+      "author": "Sam Hunt",
+      "name": "Overlord Warcasket",
+      "steamId": "3841078351",
+      "version": "1.2.0"
+    },
+    {
       "author": "Peppsen",
       "name": "P-Music",
       "steamId": "725130005",
@@ -381,9 +495,9 @@
       "version": null
     },
     {
-      "author": "Mehni",
-      "name": "Pick Up And Haul",
-      "steamId": "1279012058",
+      "author": "Meme Goddess",
+      "name": "Pick Up And Haul - Continued",
+      "steamId": "3526273433",
       "version": null
     },
     {
@@ -453,9 +567,45 @@
       "version": null
     },
     {
+      "author": "Patrick Schwarzer",
+      "name": "RimWorld: Living Waters",
+      "steamId": "3834245888",
+      "version": "1.5.0"
+    },
+    {
+      "author": "Patrick Schwarzer",
+      "name": "RimWorld: Waves",
+      "steamId": "3831078430",
+      "version": "1.5.1"
+    },
+    {
       "author": "Ludeon Studios",
       "name": "Royalty",
       "steamId": null,
+      "version": null
+    },
+    {
+      "author": "Antisodium",
+      "name": "Shadow Fix",
+      "steamId": "3797651319",
+      "version": null
+    },
+    {
+      "author": "Sam Hunt",
+      "name": "Shipcracker Warcasket",
+      "steamId": "3814428597",
+      "version": "1.4.1"
+    },
+    {
+      "author": "Mlie",
+      "name": "Show Me Your Hands",
+      "steamId": "2475965842",
+      "version": "1.7.3"
+    },
+    {
+      "author": "Stokes52",
+      "name": "Simple Cape and Hood Retexture",
+      "steamId": "3543386604",
       "version": null
     },
     {
@@ -483,15 +633,33 @@
       "version": "1.7.0"
     },
     {
+      "author": "Krelinos",
+      "name": "Social Experience from Trade",
+      "steamId": "3400608063",
+      "version": null
+    },
+    {
       "author": "Sam",
       "name": "Tilled Soil",
       "steamId": "725747149",
       "version": null
     },
     {
+      "author": "Sam Hunt",
+      "name": "Toxin Warcasket",
+      "steamId": "3821100591",
+      "version": "1.4.0"
+    },
+    {
       "author": "Superniquito",
       "name": "Trait and Backstory Icons",
       "steamId": "2873494547",
+      "version": null
+    },
+    {
+      "author": "the_heye",
+      "name": "Twitch Chat",
+      "steamId": "2075845400",
       "version": null
     },
     {
@@ -582,6 +750,12 @@
       "author": "Oskar Potocki,  Sarg Bjornson,  Chowder",
       "name": "Vanilla Cooking Expanded",
       "steamId": "2134308519",
+      "version": null
+    },
+    {
+      "author": "Sarg Bjornson,  Oskar Potocki",
+      "name": "Vanilla Cooking Expanded - Haute",
+      "steamId": "3455694362",
       "version": null
     },
     {
@@ -735,9 +909,27 @@
       "version": null
     },
     {
+      "author": "Oskar Potocki,  Sarg Bjornson,  Sokyran,  Taranchuk,  Erdelf",
+      "name": "Vanilla Gravship Expanded - Chapter 1",
+      "steamId": "3609835606",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  Sarg Bjornson,  Sokyran,  Taranchuk",
+      "name": "Vanilla Gravship Expanded - Chapter 2",
+      "steamId": "3799737423",
+      "version": null
+    },
+    {
       "author": "hourai_haikus.kotobike",
       "name": "Vanilla Hairs and Beards Retextured",
       "steamId": "3626568836",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  Taranchuk,  xrushha",
+      "name": "Vanilla Ideology Expanded - Anima Theme",
+      "steamId": "2666998627",
       "version": null
     },
     {
@@ -792,6 +984,42 @@
       "author": "erdelf,  Oskar Potocki,  legodude17,  Taranchuk,  xrushha,  Sarg Bjornson,  Sir Van,  Reann Shepard",
       "name": "Vanilla Psycasts Expanded",
       "steamId": "2842502659",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  Taranchuk,  Reann Shepard,  Sir Van",
+      "name": "Vanilla Psycasts Expanded - Hemosage",
+      "steamId": "2990596478",
+      "version": "1.0.2"
+    },
+    {
+      "author": "Oskar Potocki,  Sarg Bjornson,  Taranchuk,  Ferny",
+      "name": "Vanilla Quests Expanded - Ancients",
+      "steamId": "3618306875",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  Sarg Bjornson,  Taranchuk",
+      "name": "Vanilla Quests Expanded - Cryptoforge",
+      "steamId": "3461526070",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  Sarg Bjornson,  Taranchuk",
+      "name": "Vanilla Quests Expanded - Deadlife",
+      "steamId": "3497226454",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  Sarg Bjornson,  Taranchuk,  Ferny",
+      "name": "Vanilla Quests Expanded - Drone Factory",
+      "steamId": "3733951755",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  Sarg Bjornson,  Taranchuk,  Bread mo",
+      "name": "Vanilla Quests Expanded - The Generator",
+      "steamId": "3411401573",
       "version": null
     },
     {
@@ -879,6 +1107,12 @@
       "version": null
     },
     {
+      "author": "Oskar Potocki,  Taranchuk,  Sarg Bjornson",
+      "name": "Vanilla Ranching Expanded",
+      "steamId": "3850550231",
+      "version": null
+    },
+    {
       "author": "legodude17,  Oskar Potocki,  Sarg Bjornson",
       "name": "Vanilla Skills Expanded",
       "steamId": "3400246558",
@@ -897,6 +1131,18 @@
       "version": null
     },
     {
+      "author": "Oskar Potocki,  Helixien,  Erin,  Luizi,  ISOREX,  erdelf,  Sarg",
+      "name": "Vanilla Textures Expanded",
+      "steamId": "2016436324",
+      "version": null
+    },
+    {
+      "author": "Sarg Bjornson",
+      "name": "Vanilla Textures Expanded - Variations",
+      "steamId": "2493234474",
+      "version": null
+    },
+    {
       "author": "Oskar Potocki,  Taranchuk,  Chowder",
       "name": "Vanilla Traits Expanded",
       "steamId": "2296404655",
@@ -912,6 +1158,12 @@
       "author": "Oskar Potocki,  Sokyran,  Taranchuk,  Sarg Bjornson",
       "name": "Vanilla Weapons Expanded",
       "steamId": "1814383360",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  xrushha,  Arquebus,  Taranchuk",
+      "name": "Vanilla Weapons Expanded - Bioferrite",
+      "steamId": "3287469135",
       "version": null
     },
     {
@@ -967,6 +1219,12 @@
       "name": "Vehicle Framework",
       "steamId": "3014915404",
       "version": "1.7.2537 rev31438"
+    },
+    {
+      "author": "Jongsh",
+      "name": "Weathering",
+      "steamId": "3850358035",
+      "version": "1.0.2"
     },
     {
       "author": "WhiteGlove",

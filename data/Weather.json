@@ -310,5 +310,41 @@
     "ModSource": "Ratkin Anomaly+",
     "modactive": true,
     "Version": 2
+  },
+  "VPEH_Bloodstorm": {
+    "DefName": "VPEH_Bloodstorm",
+    "Label": "bloodstorm",
+    "Description": "Mystical downpour of blood, caused by forbidden hemosage psycast. While non-hemogenic individuals are choking on blood, sanguophages regenerate hemogen and can cast psycasts without worrying about psychic heat.",
+    "BaseCost": 600,
+    "KarmaType": "Doom",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Vanilla Psycasts Expanded - Hemosage",
+    "modactive": true,
+    "Version": 2
+  },
+  "VGE_DustCloud": {
+    "DefName": "VGE_DustCloud",
+    "Label": "dust cloud",
+    "Description": "A dense cosmic dust cloud has drifted across your sector, shrouding your gravship in particulate haze. Visibility is almost zero, and targeting systems are struggling to lock onto anything. The dust will eventually clear as the cloud drifts away.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Vanilla Gravship Expanded - Chapter 1",
+    "modactive": true,
+    "Version": 2
+  },
+  "VGE_ToxicDustCloud": {
+    "DefName": "VGE_ToxicDustCloud",
+    "Label": "toxic dust cloud",
+    "Description": "A drifting cloud of highly toxic cosmic dust has enveloped your gravship. Microscopic particulates are seeping into every exposed space, corroding surfaces and poisoning the crew.",
+    "BaseCost": 600,
+    "KarmaType": "Doom",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Vanilla Gravship Expanded - Chapter 1",
+    "modactive": true,
+    "Version": 2
   }
 }
