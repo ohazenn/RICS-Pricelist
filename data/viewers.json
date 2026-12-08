@@ -1,13 +1,157 @@
 {
-  "total": 1,
+  "total": 17,
   "viewers": [
     {
       "username": "o_hazenn",
       "karma": 1000.0,
-      "coins": 100000260,
+      "coins": 100005380,
       "isBanned": false,
       "platformIds": {
         "twitch": "488063454"
+      }
+    },
+    {
+      "username": "avise6644",
+      "karma": 1000.0,
+      "coins": 155,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "1429725192"
+      }
+    },
+    {
+      "username": "brianrussell83",
+      "karma": 500.0,
+      "coins": 860,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "1322012106"
+      }
+    },
+    {
+      "username": "cold_team",
+      "karma": 500.0,
+      "coins": 880,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "1549933880"
+      }
+    },
+    {
+      "username": "sweetnyar",
+      "karma": 711.0,
+      "coins": 421,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "499467309"
+      }
+    },
+    {
+      "username": "toxictotod",
+      "karma": 491.61423,
+      "coins": 691,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "124953068"
+      }
+    },
+    {
+      "username": "gogo_4245",
+      "karma": 500.0,
+      "coins": 387,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "544291742"
+      }
+    },
+    {
+      "username": "sindevilblade",
+      "karma": 500.0,
+      "coins": 1040,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "1009857539"
+      }
+    },
+    {
+      "username": "metaknight512",
+      "karma": 500.0,
+      "coins": 1510,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "160020589"
+      }
+    },
+    {
+      "username": "leradicateur",
+      "karma": 501.7,
+      "coins": 980,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "39276791"
+      }
+    },
+    {
+      "username": "cosmiclunarmoonvt",
+      "karma": 500.0,
+      "coins": 920,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "1520799460"
+      }
+    },
+    {
+      "username": "lord_galvatron_megatron",
+      "karma": 500.0,
+      "coins": 920,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "1519560285"
+      }
+    },
+    {
+      "username": "demonwisp56",
+      "karma": 500.0,
+      "coins": 910,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "701369059"
+      }
+    },
+    {
+      "username": "mateowolf",
+      "karma": 510.0,
+      "coins": 246,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "66125240"
+      }
+    },
+    {
+      "username": "finallemn1",
+      "karma": 500.0,
+      "coins": 640,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "268510908"
+      }
+    },
+    {
+      "username": "belgothleons",
+      "karma": 500.0,
+      "coins": 790,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "753745344"
+      }
+    },
+    {
+      "username": "shadowpuppeteer",
+      "karma": 500.0,
+      "coins": 885,
+      "isBanned": false,
+      "platformIds": {
+        "twitch": "106715570"
       }
     }
   ]

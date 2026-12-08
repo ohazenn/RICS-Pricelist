@@ -457,7 +457,7 @@
     "DefaultLootBoxSize": 1,
     "MinLootBoxSize": 1,
     "MaxLootBoxSize": 10,
-    "CustomData": "{\"childhoodWager\":\"1000\"}"
+    "CustomData": "{\"childhoodWager\":\"800\"}"
   },
   "shuffleadulthood": {
     "Enabled": true,
@@ -477,7 +477,7 @@
     "DefaultLootBoxSize": 1,
     "MinLootBoxSize": 1,
     "MaxLootBoxSize": 10,
-    "CustomData": "{\"adulthoodWager\":\"1000\"}"
+    "CustomData": "{\"adulthoodWager\":\"800\"}"
   },
   "joinraid": {
     "Enabled": true,
@@ -580,7 +580,7 @@
     "CustomData": "{\"showDebugInfo\":\"false\"}"
   },
   "giftcoins": {
-    "Enabled": false,
+    "Enabled": true,
     "CooldownSeconds": 0,
     "Cost": 0,
     "SupportsCost": false,
@@ -1124,7 +1124,7 @@
     "CooldownSeconds": 0,
     "Cost": 0,
     "SupportsCost": false,
-    "PermissionLevel": "subscriber",
+    "PermissionLevel": "everyone",
     "RequiresConfirmation": false,
     "CommandAlias": "",
     "useCommandCooldown": true,
@@ -1157,7 +1157,7 @@
     "DefaultLootBoxSize": 1,
     "MinLootBoxSize": 1,
     "MaxLootBoxSize": 10,
-    "CustomData": "{\"enableSelfRevive\":\"true\",\"enableTargetRevive\":\"true\",\"enableAllRevive\":\"true\",\"reviveCostMultiplier\":\"1.0\"}"
+    "CustomData": "{\"enableSelfRevive\":\"true\",\"enableTargetRevive\":\"true\",\"enableAllRevive\":\"true\",\"reviveCostMultiplier\":\"1\"}"
   },
   "healpawn": {
     "Enabled": true,
@@ -1980,7 +1980,7 @@
     "CustomData": "{\"allowCustom\":\"true\",\"requireResearch\":\"true\",\"archite\":\"2500\",\"complexity\":\"250\",\"metabolism\":\"500\"}"
   },
   "expertise": {
-    "Enabled": true,
+    "Enabled": false,
     "CooldownSeconds": 5,
     "Cost": 0,
     "SupportsCost": false,
@@ -2000,7 +2000,7 @@
     "CustomData": ""
   },
   "mages": {
-    "Enabled": true,
+    "Enabled": false,
     "CooldownSeconds": 5,
     "Cost": 0,
     "SupportsCost": false,
@@ -2020,7 +2020,7 @@
     "CustomData": ""
   },
   "fighters": {
-    "Enabled": true,
+    "Enabled": false,
     "CooldownSeconds": 5,
     "Cost": 0,
     "SupportsCost": false,
@@ -2040,7 +2040,7 @@
     "CustomData": ""
   },
   "class": {
-    "Enabled": true,
+    "Enabled": false,
     "CooldownSeconds": 5,
     "Cost": 0,
     "SupportsCost": false,
@@ -2060,7 +2060,7 @@
     "CustomData": ""
   },
   "spendpoints": {
-    "Enabled": true,
+    "Enabled": false,
     "CooldownSeconds": 1,
     "Cost": 0,
     "SupportsCost": false,
@@ -2080,7 +2080,7 @@
     "CustomData": ""
   },
   "spells": {
-    "Enabled": true,
+    "Enabled": false,
     "CooldownSeconds": 1,
     "Cost": 0,
     "SupportsCost": false,
@@ -2100,7 +2100,7 @@
     "CustomData": ""
   },
   "cast": {
-    "Enabled": true,
+    "Enabled": false,
     "CooldownSeconds": 1,
     "Cost": 0,
     "SupportsCost": false,
@@ -2120,7 +2120,7 @@
     "CustomData": "{\"nonViolent\":\"false\",\"riskyzone\":\"\"}"
   },
   "autocast": {
-    "Enabled": true,
+    "Enabled": false,
     "CooldownSeconds": 5,
     "Cost": 0,
     "SupportsCost": false,
@@ -2140,7 +2140,7 @@
     "CustomData": ""
   },
   "sidearms": {
-    "Enabled": true,
+    "Enabled": false,
     "CooldownSeconds": 1,
     "Cost": 0,
     "SupportsCost": false,
@@ -2300,7 +2300,7 @@
     "CustomData": ""
   },
   "isekai": {
-    "Enabled": true,
+    "Enabled": false,
     "CooldownSeconds": 1,
     "Cost": 0,
     "SupportsCost": false,
@@ -2320,7 +2320,7 @@
     "CustomData": ""
   },
   "constellation": {
-    "Enabled": true,
+    "Enabled": false,
     "CooldownSeconds": 1,
     "Cost": 0,
     "SupportsCost": false,

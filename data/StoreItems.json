@@ -4682,7 +4682,7 @@
       "IsEquippable": false,
       "IsWearable": false,
       "Mod": "Core",
-      "BasePrice": 100,
+      "BasePrice": 250,
       "Category": "Animals",
       "Enabled": true,
       "AllowForMaterial": true,
@@ -9612,7 +9612,7 @@
       "Mod": "Anomaly",
       "BasePrice": 250,
       "Category": "Books",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -9628,7 +9628,7 @@
       "Mod": "Anomaly",
       "BasePrice": 95,
       "Category": "Ghoul",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -9644,7 +9644,7 @@
       "Mod": "Anomaly",
       "BasePrice": 95,
       "Category": "Ghoul",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -9660,7 +9660,7 @@
       "Mod": "Anomaly",
       "BasePrice": 95,
       "Category": "Ghoul",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -9676,7 +9676,7 @@
       "Mod": "Anomaly",
       "BasePrice": 1895,
       "Category": "Bionic",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -9692,7 +9692,7 @@
       "Mod": "Anomaly",
       "BasePrice": 83,
       "Category": "Misc",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -9708,7 +9708,7 @@
       "Mod": "Anomaly",
       "BasePrice": 18,
       "Category": "Art",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -9724,7 +9724,7 @@
       "Mod": "Anomaly",
       "BasePrice": 18,
       "Category": "Art",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -9740,7 +9740,7 @@
       "Mod": "Anomaly",
       "BasePrice": 18,
       "Category": "Art",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -9756,7 +9756,7 @@
       "Mod": "Anomaly",
       "BasePrice": 18,
       "Category": "Art",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -9772,7 +9772,7 @@
       "Mod": "Anomaly",
       "BasePrice": 133,
       "Category": "Misc",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -9788,7 +9788,7 @@
       "Mod": "Anomaly",
       "BasePrice": 430,
       "Category": "Misc",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -9804,7 +9804,7 @@
       "Mod": "Anomaly",
       "BasePrice": 65,
       "Category": "Misc",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -9820,7 +9820,7 @@
       "Mod": "Anomaly",
       "BasePrice": 495,
       "Category": "Misc",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -9836,7 +9836,7 @@
       "Mod": "Anomaly",
       "BasePrice": 545,
       "Category": "Misc",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -9852,7 +9852,7 @@
       "Mod": "Anomaly",
       "BasePrice": 160,
       "Category": "Power",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -9868,7 +9868,7 @@
       "Mod": "Anomaly",
       "BasePrice": 200,
       "Category": "Production",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -9884,7 +9884,7 @@
       "Mod": "Anomaly",
       "BasePrice": 725,
       "Category": "Production",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -9900,7 +9900,7 @@
       "Mod": "Anomaly",
       "BasePrice": 141,
       "Category": "Power",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -9916,7 +9916,7 @@
       "Mod": "Anomaly",
       "BasePrice": 425,
       "Category": "Misc",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -9932,7 +9932,7 @@
       "Mod": "Anomaly",
       "BasePrice": 124,
       "Category": "Art",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -9948,7 +9948,7 @@
       "Mod": "Anomaly",
       "BasePrice": 525,
       "Category": "Artifacts",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -9964,7 +9964,7 @@
       "Mod": "Anomaly",
       "BasePrice": 800,
       "Category": "Artifacts",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -9980,7 +9980,7 @@
       "Mod": "Anomaly",
       "BasePrice": 60,
       "Category": "Drugs",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -9996,7 +9996,7 @@
       "Mod": "Anomaly",
       "BasePrice": 200,
       "Category": "Drugs",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -10012,7 +10012,7 @@
       "Mod": "Anomaly",
       "BasePrice": 200,
       "Category": "Drugs",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -10028,7 +10028,7 @@
       "Mod": "Anomaly",
       "BasePrice": 80,
       "Category": "Drugs",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -10044,7 +10044,7 @@
       "Mod": "Anomaly",
       "BasePrice": 1,
       "Category": "Raw resources",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -10060,7 +10060,7 @@
       "Mod": "Anomaly",
       "BasePrice": 4,
       "Category": "Leathers",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -10076,7 +10076,7 @@
       "Mod": "Anomaly",
       "BasePrice": 400,
       "Category": "Manufactured",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -10092,7 +10092,7 @@
       "Mod": "Anomaly",
       "BasePrice": 1000,
       "Category": "Misc",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -10108,7 +10108,7 @@
       "Mod": "Anomaly",
       "BasePrice": 1,
       "Category": "Meat",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -10124,7 +10124,7 @@
       "Mod": "Anomaly",
       "BasePrice": 1200,
       "Category": "Misc",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -10140,7 +10140,7 @@
       "Mod": "Anomaly",
       "BasePrice": 2000,
       "Category": "Misc",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -10156,7 +10156,7 @@
       "Mod": "Anomaly",
       "BasePrice": 61,
       "Category": "Apparel",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -10172,7 +10172,7 @@
       "Mod": "Anomaly",
       "BasePrice": 55,
       "Category": "Apparel",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -10188,7 +10188,7 @@
       "Mod": "Anomaly",
       "BasePrice": 80,
       "Category": "Apparel",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -10204,7 +10204,7 @@
       "Mod": "Anomaly",
       "BasePrice": 235,
       "Category": "Apparel",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -10220,7 +10220,7 @@
       "Mod": "Anomaly",
       "BasePrice": 510,
       "Category": "Apparel",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -10236,7 +10236,7 @@
       "Mod": "Anomaly",
       "BasePrice": 530,
       "Category": "Apparel",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -10252,7 +10252,7 @@
       "Mod": "Anomaly",
       "BasePrice": 850,
       "Category": "Apparel",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -10268,7 +10268,7 @@
       "Mod": "Anomaly",
       "BasePrice": 158,
       "Category": "Apparel",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -10284,7 +10284,7 @@
       "Mod": "Anomaly",
       "BasePrice": 600,
       "Category": "Misc",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -10300,7 +10300,7 @@
       "Mod": "Anomaly",
       "BasePrice": 495,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -10316,7 +10316,7 @@
       "Mod": "Anomaly",
       "BasePrice": 530,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -10332,7 +10332,7 @@
       "Mod": "Anomaly",
       "BasePrice": 62,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -14988,7 +14988,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 10,
       "Category": "Furniture",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15004,7 +15004,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 8,
       "Category": "Furniture",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15020,7 +15020,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 10,
       "Category": "Furniture",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15036,7 +15036,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 500,
       "Category": "Misc",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15052,7 +15052,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 500,
       "Category": "Misc",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15068,7 +15068,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 300,
       "Category": "Drugs",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15084,7 +15084,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 100,
       "Category": "Foods",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15100,7 +15100,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 300,
       "Category": "Drugs",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15116,7 +15116,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 1790,
       "Category": "Apparel",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15132,7 +15132,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 995,
       "Category": "Apparel",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15148,7 +15148,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 995,
       "Category": "Apparel",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15164,7 +15164,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 220,
       "Category": "Apparel",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15180,7 +15180,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 215,
       "Category": "Apparel",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15196,7 +15196,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 174,
       "Category": "Apparel",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15212,7 +15212,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 2,
       "Category": "Vegetarian",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15228,7 +15228,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 40,
       "Category": "Foods",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15244,7 +15244,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 194,
       "Category": "Apparel",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15260,7 +15260,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 76,
       "Category": "Apparel",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15276,7 +15276,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 6265,
       "Category": "Apparel",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15292,7 +15292,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 2035,
       "Category": "Apparel",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15308,7 +15308,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 1495,
       "Category": "Apparel",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15322,9 +15322,9 @@
       "IsEquippable": true,
       "IsWearable": false,
       "Mod": "Ratkin Anomaly+",
-      "BasePrice": 485,
+      "BasePrice": 500,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15340,7 +15340,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 3400,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15356,7 +15356,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 3400,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15372,7 +15372,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 4800,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15388,7 +15388,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 4800,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15404,7 +15404,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 4,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15420,7 +15420,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 4,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15436,7 +15436,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 4,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15452,7 +15452,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 4,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15468,7 +15468,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 4,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15484,7 +15484,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 4,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15500,7 +15500,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 4,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15514,9 +15514,9 @@
       "IsEquippable": true,
       "IsWearable": false,
       "Mod": "Ratkin Anomaly+",
-      "BasePrice": 4,
+      "BasePrice": 200,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15530,9 +15530,9 @@
       "IsEquippable": true,
       "IsWearable": false,
       "Mod": "Ratkin Anomaly+",
-      "BasePrice": 4,
+      "BasePrice": 500,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15546,9 +15546,9 @@
       "IsEquippable": true,
       "IsWearable": false,
       "Mod": "Ratkin Anomaly+",
-      "BasePrice": 4,
+      "BasePrice": 200,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15564,7 +15564,7 @@
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 4,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -19180,7 +19180,7 @@
       "Mod": "Vanilla Factions Expanded - Insectoids 2",
       "BasePrice": 750,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -19194,9 +19194,9 @@
       "IsEquippable": false,
       "IsWearable": false,
       "Mod": "Vanilla Factions Expanded - Insectoids 2",
-      "BasePrice": 100,
+      "BasePrice": 250,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -19212,7 +19212,7 @@
       "Mod": "Vanilla Factions Expanded - Insectoids 2",
       "BasePrice": 200,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -19228,7 +19228,7 @@
       "Mod": "Vanilla Factions Expanded - Insectoids 2",
       "BasePrice": 1800,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -19244,7 +19244,7 @@
       "Mod": "Vanilla Factions Expanded - Insectoids 2",
       "BasePrice": 650,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -19260,7 +19260,7 @@
       "Mod": "Vanilla Factions Expanded - Insectoids 2",
       "BasePrice": 800,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -19276,7 +19276,7 @@
       "Mod": "Vanilla Factions Expanded - Insectoids 2",
       "BasePrice": 1800,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -19292,7 +19292,7 @@
       "Mod": "Vanilla Factions Expanded - Insectoids 2",
       "BasePrice": 500,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -19308,7 +19308,7 @@
       "Mod": "Vanilla Factions Expanded - Insectoids 2",
       "BasePrice": 1500,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -19324,7 +19324,7 @@
       "Mod": "Vanilla Factions Expanded - Insectoids 2",
       "BasePrice": 200,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -19340,7 +19340,7 @@
       "Mod": "Vanilla Factions Expanded - Insectoids 2",
       "BasePrice": 750,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -19356,7 +19356,7 @@
       "Mod": "Vanilla Factions Expanded - Insectoids 2",
       "BasePrice": 100,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -19372,7 +19372,7 @@
       "Mod": "Vanilla Factions Expanded - Insectoids 2",
       "BasePrice": 500,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -19388,7 +19388,7 @@
       "Mod": "Vanilla Factions Expanded - Insectoids 2",
       "BasePrice": 2000,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -19404,7 +19404,7 @@
       "Mod": "Vanilla Factions Expanded - Insectoids 2",
       "BasePrice": 1500,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -19420,7 +19420,7 @@
       "Mod": "Vanilla Factions Expanded - Insectoids 2",
       "BasePrice": 200,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -19436,7 +19436,7 @@
       "Mod": "Vanilla Factions Expanded - Insectoids 2",
       "BasePrice": 750,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -19452,7 +19452,7 @@
       "Mod": "Vanilla Factions Expanded - Insectoids 2",
       "BasePrice": 500,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -19468,7 +19468,7 @@
       "Mod": "Vanilla Factions Expanded - Insectoids 2",
       "BasePrice": 1800,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -19484,7 +19484,7 @@
       "Mod": "Vanilla Factions Expanded - Insectoids 2",
       "BasePrice": 50,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -19500,7 +19500,7 @@
       "Mod": "Vanilla Factions Expanded - Insectoids 2",
       "BasePrice": 750,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -19516,7 +19516,7 @@
       "Mod": "Vanilla Factions Expanded - Insectoids 2",
       "BasePrice": 1800,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -19532,7 +19532,7 @@
       "Mod": "Vanilla Factions Expanded - Insectoids 2",
       "BasePrice": 1800,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -19548,7 +19548,7 @@
       "Mod": "Vanilla Factions Expanded - Insectoids 2",
       "BasePrice": 500,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27180,7 +27180,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 4000000,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27196,7 +27196,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 115,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27212,7 +27212,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 95,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27228,7 +27228,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 175,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27244,7 +27244,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 150,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27260,7 +27260,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 45,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27276,7 +27276,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 150,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27292,7 +27292,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 150,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27308,7 +27308,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 375,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27324,7 +27324,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 150,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27340,7 +27340,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 230,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27356,7 +27356,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 250,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27372,7 +27372,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 100,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27388,7 +27388,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 250,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27404,7 +27404,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 275,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27420,7 +27420,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 370,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27436,7 +27436,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 370,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27452,7 +27452,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 370,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27468,7 +27468,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 370,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27484,7 +27484,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 275,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27500,7 +27500,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 370,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27516,7 +27516,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 400,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27532,7 +27532,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 4500,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27548,7 +27548,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 3000,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27564,7 +27564,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 3000,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27580,7 +27580,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 3500,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27596,7 +27596,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 2500,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27612,7 +27612,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 1750,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27628,7 +27628,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 2500,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27644,7 +27644,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 4500,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27660,7 +27660,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 2400,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27676,7 +27676,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 4500,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27692,7 +27692,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 4000,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27708,7 +27708,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 850,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27724,7 +27724,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 750,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27740,7 +27740,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 550,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27756,7 +27756,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 750,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27772,7 +27772,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 750,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27788,7 +27788,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 850,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27804,7 +27804,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 950,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27820,7 +27820,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 950,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27836,7 +27836,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 850,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27852,7 +27852,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 750,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27868,7 +27868,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 10,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27882,9 +27882,9 @@
       "IsEquippable": false,
       "IsWearable": false,
       "Mod": "Vanilla Genetics Expanded",
-      "BasePrice": 100,
+      "BasePrice": 10,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27900,7 +27900,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 10,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27916,7 +27916,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 10,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27932,7 +27932,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 10,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27948,7 +27948,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 150,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27964,7 +27964,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 125,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27980,7 +27980,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 110,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -27996,7 +27996,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 150,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28012,7 +28012,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 120,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28028,7 +28028,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 150,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28044,7 +28044,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 175,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28060,7 +28060,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 400,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28076,7 +28076,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 180,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28092,7 +28092,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 1050,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28108,7 +28108,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 650,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28124,7 +28124,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 550,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28140,7 +28140,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 550,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28156,7 +28156,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 200,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28172,7 +28172,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 450,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28188,7 +28188,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 450,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28204,7 +28204,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 150,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28220,7 +28220,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 500,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28236,7 +28236,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 400,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28252,7 +28252,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 400,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28268,7 +28268,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 550,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28284,7 +28284,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 3000,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28300,7 +28300,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 3000,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28316,7 +28316,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 1500,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28332,7 +28332,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 3500,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28348,7 +28348,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 3500,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28364,7 +28364,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 500,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28380,7 +28380,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 2000,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28396,7 +28396,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 2000,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28412,7 +28412,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 4000,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28428,7 +28428,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 1800,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28444,7 +28444,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 1800,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28460,7 +28460,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 1800,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28476,7 +28476,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 400,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28492,7 +28492,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 350,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28508,7 +28508,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 250,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28524,7 +28524,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 450,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28540,7 +28540,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 400,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28556,7 +28556,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 105,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28572,7 +28572,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 450,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28588,7 +28588,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 1100,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28604,7 +28604,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 580,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28620,7 +28620,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 150,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28636,7 +28636,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 1000,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28652,7 +28652,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 740,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28668,7 +28668,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 120,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28684,7 +28684,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 200,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28700,7 +28700,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 750,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28716,7 +28716,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 5000,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28732,7 +28732,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 850,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28748,7 +28748,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 850,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28764,7 +28764,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 750,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28780,7 +28780,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 400,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28796,7 +28796,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 400,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28812,7 +28812,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 150,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28828,7 +28828,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 650,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28844,7 +28844,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 650,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28860,7 +28860,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 450,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28876,7 +28876,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 400,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28892,7 +28892,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 550,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28908,7 +28908,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 275,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28924,7 +28924,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 125,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28940,7 +28940,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 15,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28956,7 +28956,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 105,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28972,7 +28972,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 275,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28988,7 +28988,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 575,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -29004,7 +29004,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 500,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -29020,7 +29020,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 550,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -29036,7 +29036,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 100,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -29052,7 +29052,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 500,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -29068,7 +29068,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 370,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -29084,7 +29084,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 270,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -29100,7 +29100,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 400,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -29116,7 +29116,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 650,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -36666,7 +36666,7 @@
       "IsEquippable": false,
       "IsWearable": false,
       "Mod": "Vanilla Animals Expanded — Royal Animals",
-      "BasePrice": 2000,
+      "BasePrice": 650,
       "Category": "Animals",
       "Enabled": true,
       "AllowForMaterial": true,
@@ -45756,7 +45756,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 1400,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -45772,7 +45772,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 1400,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -45788,7 +45788,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 1400,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -45804,7 +45804,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 1350,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -45820,7 +45820,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 1700,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -45836,7 +45836,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 800,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -45852,7 +45852,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 4400,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -45868,7 +45868,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 2100,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -45884,7 +45884,7 @@
       "Mod": "Vanilla Genetics Expanded",
       "BasePrice": 1500,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -47164,7 +47164,7 @@
       "Mod": "Vanilla Quests Expanded - Cryptoforge",
       "BasePrice": 260,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -47180,7 +47180,7 @@
       "Mod": "Vanilla Quests Expanded - Cryptoforge",
       "BasePrice": 550,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -47612,7 +47612,7 @@
       "Mod": "Vanilla Quests Expanded - Ancients",
       "BasePrice": 10,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -47628,7 +47628,7 @@
       "Mod": "Vanilla Quests Expanded - Ancients",
       "BasePrice": 10,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -47644,7 +47644,7 @@
       "Mod": "Vanilla Quests Expanded - Ancients",
       "BasePrice": 10,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -47660,7 +47660,7 @@
       "Mod": "Vanilla Quests Expanded - Ancients",
       "BasePrice": 10,
       "Category": "Animals",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -52378,7 +52378,7 @@
       "IsEquippable": false,
       "IsWearable": false,
       "Mod": "Biomes! Polluted Lands",
-      "BasePrice": 10,
+      "BasePrice": 200,
       "Category": "Animals",
       "Enabled": true,
       "AllowForMaterial": true,

@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-07T13:05:02.7256660Z",
-  "totalActiveMods": 209,
+  "exportedAt": "2026-12-08T14:52:43.5827729Z",
+  "totalActiveMods": 211,
   "mods": [
     {
       "author": "Lanilor",
@@ -387,6 +387,12 @@
       "version": "1.7.1"
     },
     {
+      "author": "Zylle",
+      "name": "Map Designer",
+      "steamId": "2111424996",
+      "version": null
+    },
+    {
       "author": "m00nl1ght",
       "name": "Map Preview",
       "steamId": "2800857642",
@@ -505,6 +511,12 @@
       "name": "P-Music",
       "steamId": "725130005",
       "version": null
+    },
+    {
+      "author": "ISOREX,  legodude17,  Taranchuk,  TreadTheDawnGames,  mycroftjr,  Inglix,  fofajardo",
+      "name": "Pawn Editor",
+      "steamId": "3219801790",
+      "version": "1.2.1"
     },
     {
       "author": "EoralMilk",
