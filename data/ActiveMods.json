@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-08T14:52:43.5827729Z",
-  "totalActiveMods": 211,
+  "exportedAt": "2026-12-14T11:24:09.9558614Z",
+  "totalActiveMods": 217,
   "mods": [
     {
       "author": "Lanilor",
@@ -75,9 +75,21 @@
       "version": "6.1-Sov-rev5"
     },
     {
-      "author": "Seanbeag",
-      "name": "Anima Tree Tweaks",
-      "steamId": "3203096079",
+      "author": "Seti,  Magenta_Ivy,  Victor",
+      "name": "Anima Bionics - Forked",
+      "steamId": "2879835262",
+      "version": null
+    },
+    {
+      "author": "xrushha,  NOTDemo",
+      "name": "Anima Gear - Continued",
+      "steamId": "3545349562",
+      "version": null
+    },
+    {
+      "author": "Lucius",
+      "name": "Anima Integration",
+      "steamId": "3757556443",
       "version": null
     },
     {
@@ -186,7 +198,7 @@
       "author": "Andreas Pardeike",
       "name": "Camera+",
       "steamId": "867467808",
-      "version": "3.4.9.0"
+      "version": "3.4.10.0"
     },
     {
       "author": "Ren7z",
@@ -234,7 +246,7 @@
       "author": "Jongsh",
       "name": "Endless Horizon",
       "steamId": "3842486043",
-      "version": "1.0.0.7"
+      "version": "1.0.1.1"
     },
     {
       "author": "IcyCheeseCake",
@@ -318,7 +330,7 @@
       "author": "Andreas Pardeike",
       "name": "Harmony",
       "steamId": "2009463077",
-      "version": "3.0.4.0"
+      "version": "3.0.5.0"
     },
     {
       "author": "Sam Hunt",
@@ -414,6 +426,12 @@
       "author": "Andromeda",
       "name": "Milky Way",
       "steamId": "3773448562",
+      "version": null
+    },
+    {
+      "author": "IceZero",
+      "name": "More Anima Tree Rituals",
+      "steamId": "3822789351",
       "version": null
     },
     {
@@ -521,7 +539,7 @@
     {
       "author": "EoralMilk",
       "name": "Pawn Texture Offset Adjuster",
-      "steamId": null,
+      "steamId": "3715845771",
       "version": null
     },
     {
@@ -591,6 +609,12 @@
       "version": null
     },
     {
+      "author": "Spuffy",
+      "name": "Replantable Anima Trees (Continued)",
+      "steamId": "3503586725",
+      "version": null
+    },
+    {
       "author": "Jaxe",
       "name": "RimHUD",
       "steamId": "1508850027",
@@ -606,13 +630,13 @@
       "author": "Patrick Schwarzer",
       "name": "RimWorld: Living Waters",
       "steamId": "3834245888",
-      "version": "1.5.0"
+      "version": "1.6.0"
     },
     {
       "author": "Patrick Schwarzer",
       "name": "RimWorld: Waves",
       "steamId": "3831078430",
-      "version": "1.5.1"
+      "version": "1.5.2"
     },
     {
       "author": "Ludeon Studios",
@@ -648,7 +672,13 @@
       "author": "B4ttl3m3d (Dev),  Pumpkinlass (Art)",
       "name": "SimpleBabyCarry",
       "steamId": "3692756679",
-      "version": "7.0.0"
+      "version": "7.1.0"
+    },
+    {
+      "author": "Longman",
+      "name": "Smaller radius for Anima Trees, Shrines and Animus Stones",
+      "steamId": "2812513517",
+      "version": null
     },
     {
       "author": "Sarg",
@@ -1260,12 +1290,18 @@
       "author": "Jongsh",
       "name": "Weathering",
       "steamId": "3850358035",
-      "version": "1.0.2"
+      "version": "1.0.5"
     },
     {
       "author": "WhiteGlove",
       "name": "Whiteglove's Hemokomori Xenotype",
       "steamId": "3372236014",
+      "version": null
+    },
+    {
+      "author": "Imranfish",
+      "name": "XML Extensions",
+      "steamId": "2574315206",
       "version": null
     }
   ]
