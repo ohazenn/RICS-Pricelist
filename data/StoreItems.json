@@ -1642,7 +1642,7 @@
       "IsEquippable": false,
       "IsWearable": false,
       "Mod": "Core",
-      "BasePrice": 1700,
+      "BasePrice": 1200,
       "Category": "Drugs",
       "Enabled": true,
       "AllowForMaterial": true,

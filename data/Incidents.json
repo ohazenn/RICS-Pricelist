@@ -3400,7 +3400,7 @@
     "DisabledReason": "Not suitable for store system",
     "ShouldBeInStore": false,
     "IsAvailableForCommands": false,
-    "CooldownDays": 7,
+    "CooldownDays": 10,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Core",
     "modactive": true,

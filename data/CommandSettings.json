@@ -1124,7 +1124,7 @@
     "CooldownSeconds": 0,
     "Cost": 0,
     "SupportsCost": false,
-    "PermissionLevel": "everyone",
+    "PermissionLevel": "subscriber",
     "RequiresConfirmation": false,
     "CommandAlias": "",
     "useCommandCooldown": true,
@@ -1157,7 +1157,7 @@
     "DefaultLootBoxSize": 1,
     "MinLootBoxSize": 1,
     "MaxLootBoxSize": 10,
-    "CustomData": "{\"enableSelfRevive\":\"true\",\"enableTargetRevive\":\"true\",\"enableAllRevive\":\"true\",\"reviveCostMultiplier\":\"1\"}"
+    "CustomData": "{\"enableSelfRevive\":\"true\",\"enableTargetRevive\":\"False\",\"enableAllRevive\":\"False\",\"reviveCostMultiplier\":\"1\"}"
   },
   "healpawn": {
     "Enabled": true,
